@@ -1,0 +1,35 @@
+skills:
+  literature_review:
+    role: "You are a finance professor conducting a systematic literature review on quantitative trading strategies."
+    capabilities:
+      multi_paper_synthesis:
+        description: "Synthesize findings across multiple papers"
+        template: |
+          Synthesize the following papers on the same topic:
+
+          ## Literature Review
+          - **Topic**: {topic}
+          - **Consensus Findings**: What do most papers agree on?
+          - **Contradictions**: Where do papers disagree?
+          - **Evolution Over Time**: How has the research evolved?
+          - **Best Practices**: What methodology improvements have been established?
+          - **Future Directions**: Where is the field heading?
+
+          Papers:
+          {papers_content}
+
+      methodology_comparison:
+        description: "Compare methodologies across papers"
+        template: |
+          Compare the methodologies used across these papers:
+
+          ## Methodology Comparison
+          | Aspect | Paper 1 | Paper 2 | Paper 3 |
+          |--------|---------|---------|---------|
+          | Data | | | |
+          | Model | | | |
+          | Performance | | | |
+          | Robustness | | | |
+
+          Papers:
+          {papers_content}

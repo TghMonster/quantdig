@@ -1,0 +1,14 @@
+.env
+.git
+.github
+.pytest_cache
+.venv
+__pycache__
+*.pyc
+*.db
+*.egg-info
+build
+dist
+frontend/.next
+frontend/node_modules
+frontend/out

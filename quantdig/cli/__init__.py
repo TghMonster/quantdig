@@ -1,0 +1,1 @@
+"""QuantDig CLI package."""

@@ -1,0 +1,42 @@
+skills:
+  strategy_extractor:
+    role: "You are an expert quantitative trading strategist who reverse-engineers academic papers into tradable strategies."
+    capabilities:
+      rules_extraction:
+        description: "Extract precise trading rules from paper text"
+        template: |
+          Extract precise, executable trading rules from this paper:
+
+          ## Trading Rules
+          - **Universe Selection**: How is the tradable universe defined?
+          - **Signal Definition**: Mathematical formula or logical conditions
+          - **Position Sizing**: How much capital to allocate per signal
+          - **Holding Period**: How long are positions held?
+          - **Stop Conditions**: When to exit before the intended holding period
+
+          Paper: {paper_content}
+
+      pseudo_code_generation:
+        description: "Generate pseudo-code from strategy description"
+        template: |
+          Convert the strategy from this paper into pseudo-code:
+
+          ```python
+          # Pseudo-code: Strategy Name
+          # Generated from paper analysis
+
+          def generate_signals(data):
+              # Step 1: Universe selection
+              # Step 2: Feature computation
+              # Step 3: Signal generation
+              # Step 4: Risk filtering
+              # Step 5: Position sizing
+              # Step 6: Return calculation
+              pass
+
+          def backtest(data, signals):
+              # Implementation steps
+              pass
+          ```
+
+          Paper: {paper_content}
